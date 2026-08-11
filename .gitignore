@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+nuwa/native/vendor/
+nuwa/native/build/
