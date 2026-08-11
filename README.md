@@ -91,6 +91,12 @@ interface may change — if something doesn't line up, compare against the
 current `src/lerobot/cameras/opencv/` or `.../realsense/` backends upstream
 for the latest interface shape.
 
+## Related
+
+Built against [huggingface/lerobot](https://github.com/huggingface/lerobot).
+No upstream PR or issue is open for this yet — if that changes, link it here:
+`<!-- issue/discussion link -->`.
+
 ## License
 
 Apache License 2.0 (see [LICENSE](LICENSE)) — the LeRobot-side integration
